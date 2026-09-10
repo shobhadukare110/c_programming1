@@ -1,8 +1,0 @@
-#include<stdio.h>
-int main()     
-{
-  int age=20;
-  printf("Shweta age is %d",age);
-  return 0;
-
-}
