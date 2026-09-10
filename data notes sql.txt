@@ -1,0 +1,19 @@
+data is a raw fact and information theire are three types
+1. structured - it is symmentric arrangement
+2. unstructured - it is asymmentric arrangement, randomly store data.
+3.semi_structured - combination of structured and unstructured data, key value pair data
+
+
+database - it is a container of data
+storage - easy to retrieve and easy to store
+
+dbms- it is a CRUD OPERATION SYSTEM
+types:-1.flat file dbms - collection of files and folder
+          2.heirarchical dbms- parent-child rel
+          3. network dbms-network form, CONNECTED network
+          4.RDBMS- collection data in form of table
+     
+
+-SQL designed for managing data for RDBMS
+
+
