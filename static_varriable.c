@@ -13,4 +13,5 @@ int main()
 {
 	display();
 	display();
+	display();
 }
