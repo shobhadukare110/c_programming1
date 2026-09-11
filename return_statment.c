@@ -4,11 +4,11 @@
   int add( int a, int b)
   {
   	int c=a+b;
-  	printf("%d",c);
+  	return c;
   	
   }
   int main()
   {
-  	add(10,20);
-  	//printf("%d", add(23,45));
+  	
+  	printf("%d", add(23,45));
   }
