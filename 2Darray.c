@@ -7,7 +7,7 @@ int main()
 		{
 			for(c=0;c<3;c++)
 			{
-				printf("%d\n", num[r][c]);
+				printf("%d", num[r][c]);
 			}
 			printf("\n");
 		}
