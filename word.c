@@ -6,6 +6,8 @@ int main()
 	//scanf("%s",&word);
 	gets(word);
 	
-	printf("The word is %s",word);
+	printf("The word is ",word);
 	puts(word);
+	int len=strlen(word);
+	printf("%d",len);
 }
